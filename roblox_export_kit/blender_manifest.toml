@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "roblox_export_kit"
+version = "0.1.0"
+name = "Roblox Export Kit"
+tagline = "Check and export models for Roblox in one click"
+maintainer = "QuartzGamesStudios"
+type = "add-on"
+website = "https://github.com/PROROBLOX43/blender-roblox-export"
+tags = ["Import-Export", "Game Engine"]
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+
+[permissions]
+files = "Writes the exported model and its manifest to the folder you choose"
